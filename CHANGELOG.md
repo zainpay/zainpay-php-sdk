@@ -1,5 +1,9 @@
 # Changelog
 
+## [3.2.14] - 2026-12-10
+## Changes
+- added field for selecting paymentChannels in card initialization and if not selected it will automatically select both card and bank transfer
+
 ## [3.2.13] - 2026-09-14
 ## Changes
 - fixed total payment collected by merchant function
