@@ -19,15 +19,19 @@ class Card
         string $emailAddress,
         string $mobileNumber,
         string $zainboxCode,
-        string $callBackUrl
+        string $callBackUrl,
+        ?array $paymentChannel = null
     ): Response {
+        $paymentChannels = $paymentChannel ?? ["card", "bank_transfer"];
+        
         return $this->post($this->getModeUrl() . 'zainbox/card/initialize/payment', [
             'amount' => $amount,
             'txnRef' => $txnRef,
             'emailAddress' => $emailAddress,
             'mobileNumber' => $mobileNumber,
             'zainboxCode' => $zainboxCode,
-            'callBackUrl' => $callBackUrl
+            'callBackUrl' => $callBackUrl,
+            'paymentChannels' => $paymentChannels
         ]);
     }
 

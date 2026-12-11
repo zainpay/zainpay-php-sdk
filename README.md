@@ -218,6 +218,7 @@ The idea of overriding is brought to you for safe usage of this SDK within **asy
             '08000000000',                          //payerMobileNo - required (string)
             'THbfnDvK5o',                           //zainboxCode   - required (string)
             'https://example.net/webhook/zainpay',  //callbackUrl   - required (string)
+            ['card', 'bank_transfer'],  //paymentChannels   - optional (array|null) this will allow user to select both card and bank transfer or select the only one you want
         );
 
         if ($response->hasSucceeded()){
